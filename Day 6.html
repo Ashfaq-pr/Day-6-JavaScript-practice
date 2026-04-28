@@ -1,0 +1,70 @@
+<!-- Javascript Arrays + Objects  -->
+<!-- Creating Arrays, 
+Accessing elements
+Methods:
+.push()
+.pop()
+.map() (very important ⭐)
+.filter()
+Objects
+Key-value pairs
+Access using dot notation
+Nested objects -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 6 Practice</title>
+</head>
+<body>
+    
+
+<script>
+<!-- Creating an array -->
+ let tasks = [
+    {id: 1, task: "Learn JavaScript", completed: true},
+    {id: 2, task: "Build a project", completed: false},
+    {id: 3, task: "Practice coding", completed: false}
+ ]
+ console.log(tasks);
+
+// <!-- Accessing elements -->
+    console.log(tasks[0]); // First task
+    console.log(tasks[1]); // Second task
+    console.log(tasks[2]); // Third task    
+
+// <!-- Using .map() to create a new array of task descriptions -->
+    let taskDescriptions = tasks.map(task => task.task);
+    console.log(taskDescriptions); // ["Learn JavaScript", "Build a project", "Practice coding"]
+
+// <!-- Using .filter() to get only completed tasks -->
+    let completedTasks = tasks.filter(task => task.completed);
+    console.log(completedTasks); // [{id: 1, task: "Learn JavaScript", completed: true}]
+
+    let prices = [100, 200, 300];
+    prices.push(400);
+    console.log(prices); 
+    prices.pop();
+    console.log(prices);
+    let newPrices = prices.map(price => price + 10);
+    console.log(newPrices);
+    let expensivePrices = prices.filter(price => price > 150);
+    console.log(expensivePrices);
+
+    let product = [
+    {id: 1, name: "Laptop", price: 1000},
+    {id: 2, name: "Phone", price: 500},
+    {id: 3, name: "Tablet", price: 300}
+];
+    let expensiveProducts = product
+    .filter(product => product.price > 500)
+    .map(product => product.name);
+    console.log(expensiveProducts);
+
+
+ </script>
+
+ </body>
+</html>
